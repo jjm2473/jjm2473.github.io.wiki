@@ -1,1 +1,0 @@
-<video id="player" controls="" autoplay="1"><source src="https://raw.githubusercontents.com/shirayner/voice-of-april/main/%E5%9B%9B%E6%9C%88%E4%B9%8B%E5%A3%B0.mp4" type="video/mp4"></video>
